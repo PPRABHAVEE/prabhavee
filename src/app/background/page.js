@@ -137,7 +137,7 @@ export default function About() {
             <p className="bg-st-close">These engagements reflect a commitment to advancing responsible business conduct, strengthening corporate accountability, and integrating human rights due diligence into governance frameworks and business practices.</p>
             </div></Fold>
           <div className="posh-stats bg-stats">{STATS.engagements.slice(0, 3).concat(STATS.engagements.slice(3, 4)).map((s) => <div key={s.t}><b>{s.n}</b><span>{s.t}</span></div>)}</div>
-          <div className="bg-orgs">            <Fold title="See the organisations we have engaged"><ul className="fd-ledger bg-collabs">{DECK.collaborations.map((o, i) => <li key={o}><span>{String(i + 1).padStart(2, "0")}</span>{o}</li>)}</ul></Fold></div>
+          <div className="bg-orgs">            <details className="orglist"><summary className="btn btn--red">Click to view the organisations we have engaged</summary><ul className="fd-ledger bg-collabs">{DECK.collaborations.map((o, i) => <li key={o}><span>{String(i + 1).padStart(2, "0")}</span>{o}</li>)}</ul></details></div>
         </div>
       </section>
 

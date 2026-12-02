@@ -43,9 +43,9 @@ export default function Posh() {
       <section className="sec">
         <div className="wrap">
           <div className="posh-stats posh-stats--3">
-            <div><b>70+</b><span>organisations empowered through PoSH training</span></div>
-            <div><b>15+</b><span>participants at the July 2026 mid-year PoSH review roundtable</span></div>
-            <div><b>5</b><span>PoSH Programmes: From Compliance to Governance, 2025–26</span></div>
+            <div><b>90+</b><span>organisations empowered through PoSH training</span></div>
+            <div><b>34</b><span>participants at the Mid-Year PoSH Review: Safe Workplaces by Design (July) and PoSH Governance Review, Annual Reporting and Strategic Planning: Year-end Consultation and Governance Masterclass (November)</span></div>
+            <div><b>6</b><span>PoSH Programmes: From Compliance to Governance, 2025–26</span></div>
           </div>
           <div className="posh-progs posh-progs--one">
             <article className="posh-prog posh-prog--poster">

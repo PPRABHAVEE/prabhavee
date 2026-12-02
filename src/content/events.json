@@ -1,5 +1,102 @@
 [
  {
+  "n": 67,
+  "title": "Governance and Workplace Dignity Initiative by P/ PRABHAVEE: Safe Workplaces, Responsible Global Supply Chains",
+  "detail": [],
+  "year": "2027",
+  "yearSort": 2027,
+  "type": "Annual programme for 2027 & multi-stakeholder action",
+  "category": "Roundtables & multi-stakeholder dialogues",
+  "role": "Organiser and convenor",
+  "photoFlag": "Y",
+  "photo": "/img/gwdi-banner-2027.webp",
+  "photos": [
+   "/img/gwdi-banner-2027.webp"
+  ],
+  "links": [
+   "/programmes"
+  ],
+  "upcoming": true,
+  "description": "Building Institutional Capacity and strengthening systems for the Prevention, Protection and Redressal of Gender-Based Violence and Workplace Sexual Harassment."
+ },
+ {
+  "n": 68,
+  "title": "2-Day Capacity Building Workshop on Prevention of Sexual Harassment of Women at Workplace (PoSH) for Internal Committee Members, External Members, Compliance Consultants & Practitioners",
+  "detail": [],
+  "year": "2027",
+  "yearSort": 2027,
+  "type": "Training & capacity building",
+  "category": "Training & capacity building",
+  "role": "Organiser and facilitator",
+  "photoFlag": "N",
+  "photo": null,
+  "photos": [],
+  "links": [
+   "/programmes/posh-workshop"
+  ],
+  "upcoming": true,
+  "description": "Online, February / March 2027.",
+  "hidden": true
+ },
+ {
+  "n": 47,
+  "title": "PoSH Governance Review, Annual Reporting and Strategic Planning: Year-end Consultation and Governance Masterclass by P/ PRABHAVEE",
+  "detail": [],
+  "year": "2026",
+  "yearSort": 2026,
+  "type": "Public consultation / professional development",
+  "category": "Consultations",
+  "role": "Facilitator and trainer",
+  "photoFlag": "Y",
+  "photo": "/img/ev/47-5.webp",
+  "photos": [
+   "/img/ev/47-5.webp",
+   "/img/ev/47-6.webp",
+   "/img/ev/47-7.webp",
+   "/img/ev/47-8.webp",
+   "/img/ev/47-2.webp",
+   "/img/ev/47-3.webp",
+   "/img/ev/47-1.webp",
+   "/img/ev/47-4.webp"
+  ],
+  "links": [],
+  "upcoming": false
+ },
+ {
+  "n": 69,
+  "title": "Prevention of sexual harassment of women at workplace employee awareness session and compliance training",
+  "detail": [],
+  "year": "2026",
+  "yearSort": 2026,
+  "type": "Employee training",
+  "category": "Training & capacity building",
+  "role": "External Member",
+  "photoFlag": "N",
+  "photo": null,
+  "photos": [],
+  "links": [],
+  "upcoming": false
+ },
+ {
+  "n": 70,
+  "title": "Learning Circle 2: The First 10",
+  "detail": [],
+  "year": "2026",
+  "yearSort": 2026,
+  "type": "Trainers’ certificate programme",
+  "category": "Training & capacity building",
+  "role": "Organiser and facilitator",
+  "photoFlag": "Y",
+  "photo": "/img/ev/70-poster.webp",
+  "photos": [
+   "/img/ev/70-poster.webp",
+   "/img/ev/70-1.webp"
+  ],
+  "links": [],
+  "upcoming": false,
+  "description": "Trainers' Programme on PoSH law and practice, a 6-hour professional development workshop."
+ },
+ {
   "n": 64,
   "title": "APSCA Annual Meeting of Members & Stakeholders (AMMS) 2026 by the Association of Professional Social Compliance Auditors, Bangkok, 10–12 November 2026",
   "detail": [],
@@ -110,26 +207,6 @@
   "photos": [],
   "links": [],
   "upcoming": false
- },
- {
-  "n": 47,
-  "title": "PoSH Governance Review, Annual Reporting and Strategic Planning: Year-end Consultation and Governance Masterclass by P/ PRABHAVEE",
-  "detail": [],
-  "year": "2026",
-  "yearSort": 2026,
-  "type": "Public consultation / professional development",
-  "category": "Consultations",
-  "role": "Facilitator and trainer",
-  "photoFlag": "Y",
-  "photo": "/img/ev/47-2.webp",
-  "photos": [
-   "/img/ev/47-2.webp",
-   "/img/ev/47-3.webp",
-   "/img/ev/47-1.webp",
-   "/img/ev/47-4.webp"
-  ],
-  "links": [],
-  "upcoming": true
  },
  {
   "n": 57,

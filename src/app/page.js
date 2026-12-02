@@ -7,10 +7,23 @@ import PillarsGraphic from "@/components/site/PillarsGraphic";
 import JourneyStrip from "@/components/site/JourneyStrip";
 import { LogoRow, Credentials } from "@/components/site/TrustStrip";
 import { SITE, ENQUIRY, SERVICES, STATS, INDUSTRIES, FLAGSHIPS, PARTNER_GROUPS, FOUNDER, PILLARS, PILLAR_DETAIL } from "@/content/site";
-import Fold from "@/components/site/Fold";
+import BannerSlider from "@/components/site/BannerSlider";
 import Img from "@/components/site/Img";
 import Orbit from "@/components/site/Orbit";
 import IntersectionGraphic from "@/components/site/IntersectionGraphic";
+
+// Home page banners, in the order she asked for. The visitor moves between them with the arrows.
+const BANNERS = [
+  { img: "/img/gwdi-banner-2027.webp", href: "/programmes", alt: "Governance and Workplace Dignity Initiative. Safe Workplaces, Responsible Global Supply Chains. January–February 2027: application for annual programme.",
+    eyebrow: "Annual Programme 2027", title: "Governance & Workplace Dignity Initiative", lead: "Safe Workplaces, Responsible Global Supply Chains",
+    text: "A multi-stakeholder action advancing safe, equitable and accountable workplaces through professional learning, institutional capacity building, collaboration and policy engagement.", action: "View the programme" },
+  { img: "/img/banner-bbg-2026.webp", href: "/docs/building-better-governance-2026.pdf", alt: "Annual Roundtable 2026. Safe Workplaces by Design: A Leadership Imperative in Risk Governance. Mid-year PoSH review consultation and training",
+    eyebrow: "Annual Roundtable 2026", title: "Safe Workplaces by Design", lead: "A Leadership Imperative in Risk Governance",
+    text: "Building stronger workplace governance by fostering consultation, transparency, and shared accountability.", action: "Read the outcomes report (PDF)" },
+  { img: "/img/banner-unrbhr-partner-2026.webp", href: "/events", alt: "Spotlight: Corruption and Human Rights, at the UN Responsible Business and Human Rights Forum, Asia-Pacific",
+    eyebrow: "UNRBHR Forum, Asia-Pacific 2026", title: "Spotlight session: Corruption and Human Rights", lead: "15 September 2026, Bangkok",
+    text: "Integrating anti-corruption into HRDD for stronger governance and supply chain resilience.", action: "See our events" },
+];
 
 const HERO = [
   ["/img/unrbhr-forum-2026-55529117037-f155f3b5a1-c.webp", "Delegates at the UN Responsible Business and Human Rights Forum, Asia-Pacific 2026"],
@@ -25,9 +38,11 @@ const HERO = [
 ];
 
 export default function Home() {
-  const flagships = [...FLAGSHIPS].sort((a, b) => Number(Boolean(b.upcoming)) - Number(Boolean(a.upcoming))).filter((f) => f.img).slice(0, 4);
+  const flagships = [...FLAGSHIPS].sort((a, b) => Number(Boolean(b.upcoming)) - Number(Boolean(a.upcoming))).filter((f) => f.img && !f.eventsOnly).slice(0, 4);
   return (
     <>
+      <BannerSlider slides={BANNERS} />
+
       <section className="hero">
         <div className="hero-copy">
           <span className="eyebrow">Advisory and strategy consulting</span>
@@ -168,9 +183,10 @@ export default function Home() {
             <p>Five pillars. One purpose: stronger institutions and responsible business.</p>
           </div>
           <PillarsGraphic />
-          <Fold title="See what each pillar covers">
+          <details className="reveal pil-reveal">
+            <summary className="btn btn--red"><span className="reveal-show">View what each pillar covers</span><span className="reveal-hide">Hide what each pillar covers</span></summary>
             <ol className="pil-detail">{PILLARS.map((t, i) => <li className="pil-card" key={t}><span>0{i + 1}</span><h3>{t}</h3><ul>{PILLAR_DETAIL[i].map((b) => <li key={b}>{b}</li>)}</ul></li>)}</ol>
-          </Fold>
+          </details>
         </div>
       </section>
 
@@ -207,12 +223,12 @@ export default function Home() {
       <section className="sec sec--mist">
         <div className="wrap">
           <div className="sec-head">
-            <div><span className="eyebrow">Flagship programmes 2025–26</span><h2>Convenings, workshops and consultations.</h2></div>
+            <div><span className="eyebrow">Flagship programmes 2025, 2026, 2027</span><h2>Convenings, workshops and consultations.</h2></div>
           </div>
           <div className="cards cards--4">
             {flagships.map((f) => (
               <article className="card" key={f.title}>
-                <div className="im"><Img src={f.img} alt="" sizes="(max-width: 620px) 100vw, (max-width: 1180px) 50vw, 330px" style={f.pos ? { objectPosition: f.pos } : undefined} /></div>
+                <div className="im"><Img src={f.homeImg || f.img} alt="" sizes="(max-width: 620px) 100vw, (max-width: 1180px) 50vw, 330px" style={f.pos && !f.homeImg ? { objectPosition: f.pos } : undefined} /></div>
                 <div className="bd"><span className="when">{f.when}</span><h3>{f.title}</h3><p>{f.text}</p></div>
               </article>
             ))}

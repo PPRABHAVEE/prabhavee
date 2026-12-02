@@ -50,13 +50,13 @@ function Lightbox({ gal, onClose }) {
 
 function Tile({ ev, onOpen }) {
   const links = [
-    ...ev.links.map((l) => ({ href: l, label: l.includes("youtube") ? "Watch" : "Read more" })),
+    ...ev.links.map((l) => ({ href: l, label: l.startsWith("/") ? "View programme" : l.includes("youtube") ? "Watch" : "Read more" })),
     ...(ev.doc ? [{ href: ev.doc.href, label: ev.doc.label }] : []),
   ];
   const photos = ev.photos && ev.photos.length ? ev.photos : ev.photo ? [ev.photo] : [];
   return (
     <article className={`ev${photos.length ? " has-ph" : ""}`}>
-      {!photos.length ? <div className="ph ph--none" aria-hidden="true"><span>P/</span><em>{ev.category}</em></div> : null}
+      <div className="ph ph--none" aria-hidden="true"><span>P/</span><em>{ev.category}</em></div>
       {photos.length ? (
         <button type="button" className="ph" onClick={(e) => onOpen({ photos, i: 0, title: ev.title }, e.currentTarget)} aria-label={`View ${photos.length} ${photos.length === 1 ? "photo" : "photos"}: ${ev.title}`}>
           <Img src={photos[0]} alt="" sizes="(max-width: 620px) 100vw, (max-width: 1180px) 50vw, 420px" />
@@ -72,7 +72,7 @@ function Tile({ ev, onOpen }) {
         {ev.description ? <p className="ev-description">{ev.description}</p> : null}
         <div className="ev-foot">
           <p className="role"><span>Role</span>{ev.role}</p>
-          {links.length ? <div className="links">{links.map((l) => <a key={l.href} href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a>)}</div> : null}
+          {links.length ? <div className="links">{links.map((l) => <a key={l.href} href={l.href} {...(l.href.startsWith("/programmes") ? {} : { target: "_blank", rel: "noopener noreferrer" })}>{l.label}</a>)}</div> : null}
         </div>
       </div>
     </article>

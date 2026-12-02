@@ -7,7 +7,7 @@ import { LinkedInIcon, MailIcon } from "@/components/site/Icons";
 
 export const metadata = pageMeta("External consultants & alumni", "External consultants and alumni of P/ PRABHAVEE, including an Advocate-on-Record at the Supreme Court of India and research alumni from law and public health.", "/people/consultant");
 
-const ALUM = [["Khushi Garg", "Army Institute of Law, Mohali"], ["Manvi Tayal", "Indian Institute of Public Health, Gandhinagar"], ["Rohaan Thyagaraju V", "Symbiosis International University, Hyderabad"]];
+const ALUM = [["Khushi Garg", "Army Institute of Law, Mohali"], ["Manvi Tayal", "Indian Institute of Public Health, Gandhinagar"], ["Rohaan Thyagaraju V", "Symbiosis International University, Hyderabad"], ["Pavani Lavu", "National Law School of India University"], ["Tarun Sagar", "Christ University, Delhi-NCR"]];
 
 export default function Consultants() {
   return (

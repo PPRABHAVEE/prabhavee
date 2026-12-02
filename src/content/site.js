@@ -20,20 +20,21 @@ export const NAV = [
   { label: "Who we serve", href: "/whoWeServe", items: [] },
   { label: "People", href: "/people/founder", items: [["Founder", "/people/founder"], ["Consultants & alumni", "/people/consultant"]] },
   { label: "Engagements", href: "/events", items: [["Events", "/events"], ["Resources", "/resources"]] },
+  { label: "Programmes", href: "/programmes", items: [["Governance and Workplace Dignity Initiative 2027", "/programmes"]] },
 ];
 
 // PDF pages 23-26 (the deck's "Impact number" pages). Page 43 labels the PoSH participation list "60+ organisations"; page 26, the stats page, says 70+ and is the figure used.
 export const STATS = {
   network: [
-    { n: "1150+", t: "individuals trained" },
+    { n: "1170+", t: "individuals trained" },
     { n: "20", t: "CSOs, NGOs and social impact start-ups" },
     { n: "125+", pre: "network of", t: "academicians, consultants and policy experts" },
-    { n: "70+", t: "organisations empowered through PoSH training" },
+    { n: "90+", t: "organisations empowered through PoSH training" },
   ],
   engagements: [
     { n: "15", t: "policy and stakeholder consultations" },
     { n: "7", t: "GRI standard development consultations" },
-    { n: "15", t: "workshops, capacity-building and learning initiatives" },
+    { n: "16", t: "workshops, capacity-building and learning initiatives" },
     { n: "50+", t: "organisations engaged, including global collaborations" },
     { n: "5", t: "strategic partnerships" },
     { n: "6", t: "academic institutions and universities" },
@@ -145,18 +146,20 @@ export const PARTNER_GROUPS = [
 
 // PDF pages 35-42. Dates are the deck's, except the two flagships the deck dates to late 2026 (TNNLU dialogue series, PoSH PRO): her events sheet dates both to 2025 (events 46, 2) and the sheet is followed. `more` holds what the deck's poster pages show (exact dates, speakers, takeaways, participant profile).
 export const FLAGSHIPS = [
-  { when: "15 September 2026", title: "Spotlight session: Corruption and Human Rights", text: "Integrating anti-corruption into HRDD for stronger governance and supply chain resilience, with session partners Supriya Madan (BT Group) and Garima Dhiman, at the UN Responsible Business and Human Rights Forum, Asia-Pacific 2026 in Bangkok.", img: "/img/deck/flagship-spotlight-1.webp",
-    more: {
-      facts: ["13:00 ICT, Bangkok, Thailand", "Forum theme: Remedy, Accountability and Trust", "The session explores how bribery, falsified reporting, weak compliance, unethical recruitment, compromised procurement, unsafe workplaces and ineffective grievance mechanisms enable human rights harms."],
-      speakers: [["Anumita Sarkar", "Founder, P/ PRABHAVEE"], ["Praswad", "Chairman, SEA Actions"], ["Supriya Madan", "Global Ethics and Compliance Leader; Principal at BT Group"], ["Garima Dhiman", "Independent Business and Human Rights Specialist"]],
-    } },
-  { when: "13 November 2026", upcoming: true, title: "PoSH Governance Review, Annual Reporting and Strategic Planning: Year-end Consultation and Governance Masterclass", text: "A strategic learning journey for organisations committed to stronger governance and safer workplaces.", img: "/img/ev/47-2.webp", img2: "/img/ev/47-3.webp", pos: "center 20%",
+  { when: "2027", eventsOnly: true, upcoming: true, title: "Governance and Workplace Dignity Initiative: Safe Workplaces, Responsible Global Supply Chains", text: "Building Institutional Capacity and strengthening systems for the Prevention, Protection and Redressal of Gender-Based Violence and Workplace Sexual Harassment.", img: "/img/gwdi-poster.webp" },
+  { when: "13 November 2026", title: "PoSH Governance Review, Annual Reporting and Strategic Planning: Year-end Consultation and Governance Masterclass", text: "A strategic learning journey for organisations committed to stronger governance and safer workplaces.", img: "/img/ev/47-2.webp", img2: "/img/ev/47-3.webp", pos: "center 20%", homeImg: "/img/ev/47-7.webp",
     more: {
       facts: ["13 November 2026, 2:00 to 4:00 PM IST, online", "Q4: Dialogue, reflection and action"],
       speakers: [["Suruchi Kumar", "Founder and principal attorney, Law Chambers of Suruchi Kumar (SKLC)"], ["Madhu Mehra", "Founder, Partners for Law in Development (PLD)"], ["Anumita Sarkar", "Founder, P/ PRABHAVEE"]],
       takeaways: [["Why Q4?", "Quarter 4 of a financial year presents a strategic opportunity for organisations to move beyond routine compliance and undertake a meaningful review of their PoSH governance framework before the close of the reporting cycle."]],
       profile: ["Internal Committee members", "External Members", "Organisational leaders"],
     } },
+  { when: "15 September 2026", title: "Spotlight session: Corruption and Human Rights", text: "Integrating anti-corruption into HRDD for stronger governance and supply chain resilience, with session partners Supriya Madan (BT Group) and Garima Dhiman, at the UN Responsible Business and Human Rights Forum, Asia-Pacific 2026 in Bangkok.", img: "/img/deck/flagship-spotlight-1.webp",
+    more: {
+      facts: ["13:00 ICT, Bangkok, Thailand", "Forum theme: Remedy, Accountability and Trust", "The session explores how bribery, falsified reporting, weak compliance, unethical recruitment, compromised procurement, unsafe workplaces and ineffective grievance mechanisms enable human rights harms."],
+      speakers: [["Anumita Sarkar", "Founder, P/ PRABHAVEE"], ["Praswad", "Chairman, SEA Actions"], ["Supriya Madan", "Global Ethics and Compliance Leader; Principal at BT Group"], ["Garima Dhiman", "Independent Business and Human Rights Specialist"]],
+    } },
+  { when: "2026", title: "Learning Circle 2: The First 10", text: "Trainers' Programme on PoSH law and practice, a 6-hour professional development workshop.", img: "/img/ev/70-poster.webp" },
   { when: "17 July 2026", title: "Roundtable: Safe Workplaces by Design", text: "A leadership imperative in risk governance: a mid-year PoSH review consultation and training. 15+ participants.", img: "/img/17-july-2026-roundtable.webp",
     more: {
       facts: ["Annual Roundtable 2026, launched", "2:00 to 5:00 PM IST, online"],
@@ -237,7 +240,7 @@ export const JOURNEY = [
   { y: "May 2025", t: "Research and partnerships", d: "Policy dialogue and academic research begin." },
   { y: "2025–26", t: "Flagship programmes", d: "Nine convenings, workshops and consultations." },
   { y: "Sep 2026", t: "Spotlight session", d: "Hosted at the UNRBHR Forum, Asia-Pacific, 2026." },
-  { y: "Nov 2026", t: "Governance masterclass", d: "PoSH year-end consultation.", upcoming: true },
+  { y: "Nov 2026", t: "Governance masterclass", d: "PoSH year-end consultation." },
 ];
 
 // ---------------------------------------------------------------- framework graphic (deck slides 11-14): short lines for the graphic
@@ -350,6 +353,8 @@ export const NETWORK_BLOCKS = [
       ["Teaching Business and Human Rights Forum", "Academic network", "Affiliate"],
       ["eLearnPOSH.com", "E-learning provider (PoSH)", "Learning partner", "https://elearnposh.com/em-directory/profile1/?id=7xKh7m"],
       ["Indian LegalTech Network (ILTN)", "Legal technology network", "Member", "https://www.indianlegaltech.net/"],
+      ["Vital Voices Global Network", "Global community", "Member"],
+      ["Asia Justice Coalition (AJC)", "Coalition", "Reading Circle Member", "https://www.asiajusticecoalition.org/"],
     ] },
     { title: "Mentorship", subtitle: "Ongoing", items: [
       ["New Delhi Institute of Management (NDIM)", "Academic institution", "Industry mentor"],
