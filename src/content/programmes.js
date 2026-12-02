@@ -21,7 +21,7 @@ export const INITIATIVE = {
 
 // 1 Dec: "Organiser and Collaborating Partners" tab, wording from her revisions document.
 export const PARTNERS = {
-  organiser: { role: "Conceptualised & Organised by", name: "P/ PRABHAVEE", linkedin: "https://www.linkedin.com/company/prabhavee/" },
+  organiser: { role: "Conceptualised & Organised by", name: "Anumita Sarkar", photo: "/img/anumita-sarkar.webp", lines: ["Founder, P/ PRABHAVEE"], org: "P/ PRABHAVEE", linkedin: "https://www.linkedin.com/company/prabhavee/" },
   knowledge: {
     role: "Guest Speaker & Knowledge Partner",
     name: "Suruchi Kumar",

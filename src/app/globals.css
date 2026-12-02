@@ -2464,3 +2464,7 @@ body:has(#panel-open-registration:not([hidden])) .pg-lead-actions .pg-register {
 .pg-partners .pg-partner-former p { font-size: 14px; }
 .pg-partner-link { display: inline-grid; place-items: center; width: 44px; height: 44px; margin-top: 14px; color: var(--green); }
 .pg-partner-link:hover { color: var(--red-ink); }
+
+/* 2 Dec: organiser tile now matches the partner tile: photo, name, role, then the P/ PRABHAVEE logo */
+.pg-partner-org img { width: 150px; height: auto; margin-inline: auto; }
+.pg-partners .pg-partner-org { color: inherit; }

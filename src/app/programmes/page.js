@@ -52,8 +52,11 @@ const PARTNER_TAB = (
     <div className="pg-partners">
       <article>
         <small>{organiser.role}</small>
-        <div className="pg-partner-logo"><img src="/images/logo.png" alt={organiser.name} width="498" height="162" /></div>
-        <a className="pg-partner-link" href={organiser.linkedin} target="_blank" rel="noopener noreferrer"><LinkedInIcon size={22} /><span className="sr-only">{organiser.name} on LinkedIn (opens in a new tab)</span></a>
+        <img className="pg-partner-photo" src={organiser.photo} alt={organiser.name} width="144" height="144" />
+        <h3>{organiser.name}</h3>
+        {organiser.lines.map((l) => <p key={l}>{l}</p>)}
+        <div className="pg-partner-former pg-partner-org"><img src="/images/logo.png" alt={organiser.org} width="498" height="162" /></div>
+        <a className="pg-partner-link" href={organiser.linkedin} target="_blank" rel="noopener noreferrer"><LinkedInIcon size={22} /><span className="sr-only">{organiser.org} on LinkedIn (opens in a new tab)</span></a>
       </article>
       <article>
         <small>{knowledge.role}</small>
