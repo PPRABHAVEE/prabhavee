@@ -2468,3 +2468,32 @@ body:has(#panel-open-registration:not([hidden])) .pg-lead-actions .pg-register {
 /* 2 Dec: organiser tile now matches the partner tile: photo, name, role, then the P/ PRABHAVEE logo */
 .pg-partner-org img { width: 150px; height: auto; margin-inline: auto; }
 .pg-partners .pg-partner-org { color: inherit; }
+
+/* ---- Workshop page (Professional Practice and Learning), Dec 2026 ---- */
+.pw-hero { position: relative; width: 100%; background: #111; }
+.pw-hero > img { display: block; width: 100%; height: clamp(360px, 46vw, 640px); object-fit: cover; }
+.pw-hero-card { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(880px, 90%); background: rgba(255,255,255,.94); padding: clamp(22px, 3vw, 40px); text-align: center; }
+.pw-hero-card h1 { color: var(--red-ink); font-size: clamp(24px, 3vw, 40px); line-height: 1.14; margin: 8px 0 14px; }
+.pw-hero-card p { font-size: clamp(15px, 1.4vw, 18px); margin: 0 0 18px; }
+.pw-audience { text-align: center; padding-block: 40px; }
+.pw-audience p { font-size: clamp(18px, 1.8vw, 24px); font-weight: 600; max-width: 56ch; margin: 0 auto; }
+.pw-split { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+.pw-photo { width: 100%; height: auto; border-radius: 4px; }
+.pw-circles { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
+.pw-circles li { text-align: center; }
+.pw-disc { display: grid; place-items: center; width: 92px; height: 92px; margin: 0 auto 16px; border-radius: 50%; border: 2px solid var(--red-ink); color: var(--red-ink); font-weight: 800; font-size: 22px; background: #fff; }
+.pw-circles h3 { font-size: 18px; margin: 0 0 8px; }
+.pw-circles p { font-size: 15px; color: var(--muted); margin: 0; }
+.pw-modules { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.pw-modules li { display: flex; gap: 12px; align-items: baseline; background: #fff; border-left: 3px solid var(--green); padding: 10px 14px; font-size: 16px; }
+.pw-modules b { flex: none; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--red-ink); min-width: 76px; }
+.pw-cert { max-width: 860px; }
+@media (max-width: 900px) {
+  .pw-split { grid-template-columns: 1fr; gap: 28px; }
+  .pw-circles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .pw-hero > img { height: 220px; }
+  .pw-hero-card { position: static; transform: none; width: 100%; }
+  .pw-circles { grid-template-columns: 1fr; }
+}
