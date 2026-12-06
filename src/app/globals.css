@@ -2275,7 +2275,7 @@ main > .sec:has(.ws-cards) { background: var(--mist); color: var(--ink); }
 @media (max-width: 620px) { .policy-copy li { font-size: 16px; } }
 
 /* ---------- Programmes (27 Nov): Governance and Workplace Dignity Initiative and PoSH workshop ---------- */
-.pg-ticker { background: var(--red); color: var(--ink); overflow: hidden; }
+.pg-ticker { background: var(--red); color: #fff; overflow: hidden; }
 .pg-ticker-track { display: flex; width: max-content; animation: marquee 36s linear infinite; }
 .pg-ticker:hover .pg-ticker-track { animation-play-state: paused; }
 .pg-ticker-track span { display: flex; align-items: center; gap: 28px; padding: 13px 28px 13px 0; font-weight: 800; font-size: 13.5px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
