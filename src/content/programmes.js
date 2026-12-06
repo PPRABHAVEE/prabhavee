@@ -97,7 +97,7 @@ export const OPEN_REGISTRATION = [
 export const WORKSHOP = {
   name: "A 2-Day Strategic Capacity Building Workshop on Prevention of Sexual Harassment of Women at Workplace",
   positioning: "Building professional competence in statutory implementation and inquiry practice. Upholding procedural fairness in workplace sexual harassment redressal.",
-  audienceLine: "For Internal Committee Members, External Members, PoSH Practitioners and Allied Professionals, Consultants and Compliance Professionals.",
+  audienceLine: "For Internal Committee Members, External Members, Prevention of Sexual Harassment of Women at Workplace Practitioners and Allied Professionals, Consultants and Compliance Professionals.",
   ctaLine: "Professional training, advanced workshops, practitioner development and capacity building.",
   about: [
     "A practical, strategic capacity-building workshop designed to strengthen the Internal Committee’s capacity to effectively handle complaints of sexual harassment in accordance with statutory requirements, while sensitively applying and balancing the principles of natural justice, confidentiality, workplace ethics, and organisational risk management.",
@@ -107,10 +107,12 @@ export const WORKSHOP = {
   circles: [
     ["Internal Committee Members and Presiding Officers", "Strengthening understanding of statutory duties, roles and responsibilities, inquiry procedures, evidence assessment and reasoned recommendations."],
     ["External Members", "Strengthening independent oversight, impartiality and the application of natural justice and procedural fairness in workplace sexual harassment inquiries."],
-    ["PoSH Practitioners & Allied Professionals", "Legal and professional practice for Lawyers, HR professionals, gender justice practitioners, researchers and NGO professionals working on women's rights, workplace safety and the protection of women workers, including those in blue-collar occupations and informal employment."],
+    ["Prevention of Sexual Harassment of Women at Workplace Practitioners and Allied Professionals", "Legal and professional practice for Lawyers, HR professionals, gender justice practitioners, researchers and NGO/ CSO professionals working on women's rights, gender-based violence, workplace safety, and the protection of women and rights workers in blue-collar occupations and informal employment."],
     ["Consultants and Compliance Professionals", "Building advisory and implementation capabilities to support organisational compliance, strengthen policies and procedures, and improve institutional redressal mechanisms."],
   ],
-  facts: [["Mode", "Online"], ["Fee", "INR 4,500/-"], ["Total duration of 2-day programme", "5 hours"], ["Assessment", "Live on the second day of the programme"], ["Certificate of completion", "Yes"]],
+  facts: [["Mode", "Online"], ["Training dates", "25–26 February 2027"], ["Total duration of 2-day programme", "5 hours"], ["Assessment", "Live on the second day of the programme"], ["Certificate of completion", "Yes"], ["Cohort size", "Limited to 10 participants"]],
+  datesNote: "These dates have been selected to minimise disruption to participants’ regular work schedules.",
+  banner: { text: "Application Open. Workshop Dates: 25-26 February 2027. Registration Deadline: 24 February 2027.", cta: "REGISTER NOW" },
   objectives: [
     "Strengthen practical capacity to receive, assess, and handle complaints in line with statutory requirements, procedural fairness, and principles of natural justice.",
     "Build inquiry and decision-making competence through case-based learning on evidence evaluation, confidentiality, documentation standards, sensitive handling of parties, and legally compliant inquiry processes.",
@@ -130,18 +132,34 @@ export const WORKSHOP = {
     "Case Studies",
     "Closing with reflections and live assessment",
   ],
-  methods: ["Structured short lectures", "Scenario-based exercises / case studies", "Analysis of judicial rulings", "Guided group discussion and consultation", "Live assessment"],
+  methods: ["Expert-led technical sessions", "Practical case studies and workplace scenarios", "Inquiry-based exercises and simulations", "Interpretation and application of statutory provisions", "Group discussions and peer learning", "Live Assessment"],
+  toolkit: ["Curated programme learning materials", "Certificate of Completion (subject to fulfilment of programme and assessment requirements)", "Practical resources and reference materials for professional application"],
   outcomes: ["Legal understanding and interpretation", "IC roles, responsibilities and accountability", "Inquiry procedures and principle of natural justice", "Evidence assessment and documentation", "Procedural fairness and confidentiality", "Findings, recommendations and reporting"],
+  certificate: "Participants will receive a Certificate from a recognised Prevention of Sexual Harassment of Women at Workplace Trainer registered with the Ministry of Women & Child Development, Government of India, upon full attendance and completion of the training hours, including the live assessment.",
   participants: [
     "Internal Committee (IC) Members and Presiding Officers",
     "External Members of Internal Committees",
     "NGO, CSO and Development Sector Representatives",
     "Gender Justice, Women's Rights and Social Sector Professionals",
-    "PoSH Consultants, Trainers and Practitioners",
+    "Prevention of Sexual Harassment of Women at Workplace Consultants, Trainers and Practitioners",
     "Lawyers, Legal Professionals and In-house Counsels",
     "Human Resources, People and Culture Professionals",
     "Managers, Senior Leadership and Organisational Decision-makers",
     "Founders, Entrepreneurs and Start-ups",
-    "Individuals seeking to develop a deeper understanding of the PoSH Act, 2013, workplace sexual harassment prevention and institutional redressal mechanisms.",
+    "Individuals seeking to develop a deeper understanding of the Prevention of Sexual Harassment of Women at Workplace Act, 2013, workplace sexual harassment prevention and institutional redressal mechanisms.",
   ],
 };
+
+export const WORKSHOP_FAQ = [
+  ["Who should attend this two-day Strategic Capacity Building Workshop?", ["The programme is designed for professionals engaged in, or seeking to develop expertise in, the prevention of sexual harassment at the workplace, statutory implementation and workplace grievance redressal."]],
+  ["What will I learn from this two-day programme?", ["The workshop covers the statutory framework under the Act, roles and responsibilities of Internal Committees, complaint handling, inquiry procedures, principles of natural justice, procedural fairness, confidentiality, documentation and institutional accountability."]],
+  ["Will the programme include practical exercises and case-based learning?", ["Yes. In addition to expert-led sessions, the programme incorporates practical case studies, workplace scenarios, guided discussions and inquiry-based exercises to facilitate the application of statutory provisions and procedural principles in real-world situations."]],
+  ["Will participants receive a certificate upon completion?", ["Participants who successfully complete the two-day programme, comprising five hours of professional training, and undertake the prescribed live assessment will be awarded a Certificate of Completion.", "Participants who do not complete the live assessment will not be eligible to receive a certificate."]],
+  ["What is the registration and refund policy?", ["Registration is confirmed upon receipt of the applicable programme fee. Please note that registration fees, once paid, are non-refundable.", "Participants are advised to review the programme details and participation requirements before completing registration."]],
+  ["Can organisations nominate multiple participants for the programme?", ["Yes. Organisations may nominate multiple participants, including Internal Committee members, HR, compliance and ethics professionals. For institutional nominations or group registration enquiries, please contact P/ PRABHAVEE directly."]],
+  ["Are there any early-bird or group registration discounts?", ["For institutional nominations or group registration enquiries, please contact P/ PRABHAVEE directly."]],
+  ["What is included in the programme registration fee?", ["The registration fee covers:"], ["Participation in the two-day Strategic Capacity Building Workshop", "Access to programme learning materials", "Practical learning resources and participant toolkit", "Certificate of Completion, subject to fulfilment of the programme's attendance and assessment requirements"]],
+  ["How do I secure my seat in the programme?", ["Participants can register through the online registration process and complete the applicable payment. Registration will be confirmed upon successful receipt of the programme fee and submission of the required registration details."]],
+  ["Can I receive an invoice or payment acknowledgement for my registration?", ["Yes. Participants will receive a payment acknowledgement upon successful registration. An invoice can be issued upon request."]],
+  ["What happens if I am unable to attend after registering? Can someone else attend in my place?", ["If a registered participant is unable to attend, they may contact P/ PRABHAVEE to enquire about the possibility of a nomination substitution, subject to prior approval.", "Please note that registration fees, once paid, are non-refundable."]],
+];

@@ -2470,13 +2470,13 @@ body:has(#panel-open-registration:not([hidden])) .pg-lead-actions .pg-register {
 .pg-partners .pg-partner-org { color: inherit; }
 
 /* ---- Workshop page (Professional Practice and Learning), Dec 2026 ---- */
-.pw-hero { position: relative; width: 100%; background: #111; }
+.pw-hero { position: relative; width: 100%; background: #111; perspective: 1400px; overflow: hidden; }
 .pw-hero > img { display: block; width: 100%; height: clamp(360px, 46vw, 640px); object-fit: cover; }
-.pw-hero-card { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(880px, 90%); background: rgba(255,255,255,.94); padding: clamp(22px, 3vw, 40px); text-align: center; }
+.pw-hero-card { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(880px, 90%); background: rgba(255,255,255,.76); -webkit-backdrop-filter: blur(7px); backdrop-filter: blur(7px); padding: clamp(22px, 3vw, 40px); text-align: center; transform-style: preserve-3d; transform: translate(-50%, -50%) rotateX(3deg); box-shadow: 14px 14px 0 var(--red-ink), 0 30px 60px rgba(0,0,0,.45); }
 .pw-hero-card h1 { color: var(--red-ink); font-size: clamp(24px, 3vw, 40px); line-height: 1.14; margin: 8px 0 14px; }
 .pw-hero-card p { font-size: clamp(15px, 1.4vw, 18px); margin: 0 0 18px; }
 .pw-audience { text-align: center; padding-block: 40px; }
-.pw-audience p { font-size: clamp(18px, 1.8vw, 24px); font-weight: 600; max-width: 56ch; margin: 0 auto; }
+.pw-audience p { font-size: 18px; font-weight: 600; max-width: 64ch; margin: 0 auto; }
 .pw-split { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 48px; align-items: center; }
 .pw-photo { width: 100%; height: auto; border-radius: 4px; }
 .pw-circles { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
@@ -2497,3 +2497,21 @@ body:has(#panel-open-registration:not([hidden])) .pg-lead-actions .pg-register {
   .pw-hero-card { position: static; transform: none; width: 100%; }
   .pw-circles { grid-template-columns: 1fr; }
 }
+
+/* ---- Workshop page: review round 5 Dec 2026 ---- */
+.pw-ticker { background: var(--red-ink); color: #fff; overflow: hidden; white-space: nowrap; }
+.pw-ticker-track { display: flex; width: max-content; animation: pw-ticker 45s linear infinite; }
+.pw-ticker:hover .pw-ticker-track { animation-play-state: paused; }
+.pw-ticker-set { display: flex; flex: none; margin: 0; max-width: none; padding: 10px 0; font-size: 15px; font-weight: 600; letter-spacing: .02em; }
+.pw-ticker-set span { padding-right: 56px; }
+.pw-ticker-set a { color: #fff; font-weight: 800; text-decoration: underline; text-underline-offset: 4px; margin-left: 6px; }
+@keyframes pw-ticker { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .pw-ticker-track { animation: none; } .pw-ticker { overflow-x: auto; } }
+.pw-ul { text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 3px; text-underline-offset: 8px; }
+.pw-faq details { background: #fff; border: 1px solid var(--line-soft); border-left: 3px solid var(--green); padding: 16px 20px; margin-bottom: 10px; }
+.pw-faq summary { cursor: pointer; font-weight: 700; font-size: 17px; line-height: 1.45; }
+.pw-faq details[open] summary { margin-bottom: 10px; color: var(--green); }
+.pw-faq details p { margin: 0 0 10px; max-width: 82ch; }
+.nav .sub a[aria-current="page"] { font-weight: 500; background: #fff; }
+.nav .sub a[aria-current="page"]:hover { background: #013b230f; }
+@media (max-width: 560px) { .pw-hero-card { transform: none; box-shadow: none; } }
