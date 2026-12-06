@@ -111,6 +111,7 @@ export const WORKSHOP = {
     ["Consultants and Compliance Professionals", "Building advisory and implementation capabilities to support organisational compliance, strengthen policies and procedures, and improve institutional redressal mechanisms."],
   ],
   facts: [["Mode", "Online"], ["Training dates", "25–26 February 2027"], ["Total duration of 2-day programme", "5 hours"], ["Assessment", "Live on the second day of the programme"], ["Certificate of completion", "Yes"], ["Cohort size", "Limited to 10 participants"]],
+  fee: "INR 3500/-",
   datesNote: "These dates have been selected to minimise disruption to participants’ regular work schedules.",
   banner: { text: "Application Open. Workshop Dates: 25-26 February 2027. Registration Deadline: 24 February 2027.", cta: "REGISTER NOW" },
   objectives: [
@@ -151,9 +152,9 @@ export const WORKSHOP = {
 };
 
 export const WORKSHOP_FAQ = [
-  ["Who should attend this two-day Strategic Capacity Building Workshop?", ["The programme is designed for professionals engaged in, or seeking to develop expertise in, the prevention of sexual harassment at the workplace, statutory implementation and workplace grievance redressal."]],
+  ["Who should attend this two-day Strategic Capacity Building Workshop?", ["The programme is designed for professionals engaged in, or seeking to develop expertise in, the prevention of sexual harassment at the workplace, statutory implementation and workplace grievance redressal.", "Review the [[value proposition]] / [[strategic benefits]] as stated on the page and “[[who should participate]]”."]],
   ["What will I learn from this two-day programme?", ["The workshop covers the statutory framework under the Act, roles and responsibilities of Internal Committees, complaint handling, inquiry procedures, principles of natural justice, procedural fairness, confidentiality, documentation and institutional accountability."]],
-  ["Will the programme include practical exercises and case-based learning?", ["Yes. In addition to expert-led sessions, the programme incorporates practical case studies, workplace scenarios, guided discussions and inquiry-based exercises to facilitate the application of statutory provisions and procedural principles in real-world situations."]],
+  ["Will the programme include practical exercises and case-based learning?", ["Yes. In addition to expert-led sessions, the programme includes practical case studies, workplace scenarios, guided discussions, and inquiry-based exercises to help participants apply statutory provisions and procedural principles in real-world situations."]],
   ["Will participants receive a certificate upon completion?", ["Participants who successfully complete the two-day programme, comprising five hours of professional training, and undertake the prescribed live assessment will be awarded a Certificate of Completion.", "Participants who do not complete the live assessment will not be eligible to receive a certificate."]],
   ["What is the registration and refund policy?", ["Registration is confirmed upon receipt of the applicable programme fee. Please note that registration fees, once paid, are non-refundable.", "Participants are advised to review the programme details and participation requirements before completing registration."]],
   ["Can organisations nominate multiple participants for the programme?", ["Yes. Organisations may nominate multiple participants, including Internal Committee members, HR, compliance and ethics professionals. For institutional nominations or group registration enquiries, please contact P/ PRABHAVEE directly."]],

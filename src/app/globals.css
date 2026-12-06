@@ -2472,7 +2472,7 @@ body:has(#panel-open-registration:not([hidden])) .pg-lead-actions .pg-register {
 /* ---- Workshop page (Professional Practice and Learning), Dec 2026 ---- */
 .pw-hero { position: relative; width: 100%; background: #111; perspective: 1400px; overflow: hidden; }
 .pw-hero > img { display: block; width: 100%; height: clamp(360px, 46vw, 640px); object-fit: cover; }
-.pw-hero-card { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(880px, 90%); background: rgba(255,255,255,.76); -webkit-backdrop-filter: blur(7px); backdrop-filter: blur(7px); padding: clamp(22px, 3vw, 40px); text-align: center; transform-style: preserve-3d; transform: translate(-50%, -50%) rotateX(3deg); box-shadow: 14px 14px 0 var(--red-ink), 0 30px 60px rgba(0,0,0,.45); }
+.pw-hero-card { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(880px, 90%); background: rgba(255,255,255,.93); padding: clamp(22px, 3vw, 40px); text-align: center; box-shadow: 0 2px 0 #fff inset, 0 10px 0 -2px rgba(0,0,0,.18), 0 28px 50px rgba(0,0,0,.42); animation: pw-float 5s ease-in-out infinite; }
 .pw-hero-card h1 { color: var(--red-ink); font-size: clamp(24px, 3vw, 40px); line-height: 1.14; margin: 8px 0 14px; }
 .pw-hero-card p { font-size: clamp(15px, 1.4vw, 18px); margin: 0 0 18px; }
 .pw-audience { text-align: center; padding-block: 40px; }
@@ -2514,4 +2514,16 @@ body:has(#panel-open-registration:not([hidden])) .pg-lead-actions .pg-register {
 .pw-faq details p { margin: 0 0 10px; max-width: 82ch; }
 .nav .sub a[aria-current="page"] { font-weight: 500; background: #fff; }
 .nav .sub a[aria-current="page"]:hover { background: #013b230f; }
-@media (max-width: 560px) { .pw-hero-card { transform: none; box-shadow: none; } }
+@media (max-width: 560px) { .pw-hero-card { transform: none; box-shadow: none; animation: none; } }
+
+/* ---- Workshop page: review round 6 Dec 2026 ---- */
+@keyframes pw-float { 0%, 100% { transform: translate(-50%, -50%); } 50% { transform: translate(-50%, calc(-50% - 9px)); } }
+@media (prefers-reduced-motion: reduce) { .pw-hero-card { animation: none; } }
+.nav .sub a[aria-current="page"], .nav .sub a[aria-current="page"]:hover { color: var(--ink); }
+.pw-fee { margin-top: 22px; }
+.pw-fee b { display: block; margin-top: 12px; font-size: 26px; }
+.pw-nums { margin: 0; padding: 0; list-style: none; counter-reset: pwn; display: grid; gap: 12px; }
+.pw-nums li { counter-increment: pwn; display: flex; gap: 14px; align-items: baseline; }
+.pw-nums li::before { content: counter(pwn) "."; flex: none; min-width: 26px; font-weight: 800; color: var(--red-ink); }
+.pw-static-banner { margin: 36px 0 0; background: var(--red-ink); color: #fff; text-align: center; padding: 14px 20px; font-size: 17px; letter-spacing: .02em; }
+.pw-fee .pg-fee-label { display: block; font-size: 14px; color: var(--muted); }
