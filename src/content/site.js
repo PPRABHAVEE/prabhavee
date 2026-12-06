@@ -1,3 +1,4 @@
+import { SHOW_INITIATIVE, SHOW_WORKSHOP } from "@/lib/release";
 // Single source for site copy. Wording comes from Anumita Sarkar's pitch deck unless a comment says otherwise.
 // The deck PDF (52 pages, Canva export of 14 Oct 2026) is the single source of truth. Where the older PowerPoint export differs, the PDF wins.
 // Page numbers in comments below are PDF pages.
@@ -20,9 +21,9 @@ export const NAV = [
   { label: "Who we serve", href: "/whoWeServe", items: [] },
   { label: "People", href: "/people/founder", items: [["Founder", "/people/founder"], ["Consultants & alumni", "/people/consultant"]] },
   { label: "Engagements", href: "/events", items: [["Events", "/events"], ["Resources", "/resources"]] },
-  { label: "Programmes", href: "/programmes", items: [["Governance and Workplace Dignity Initiative 2027", "/programmes"]] },
-  // Phase II: goes live 2/3 Jan 2027. Shown on the review preview only until then.
-  ...(process.env.NEXT_PUBLIC_REVIEW_PREVIEW === "1" ? [{ label: "Professional Practice and Learning", href: "/programmes/posh-workshop", items: [["Strategic Capacity Building Workshop on Prevention of Sexual Harassment of Women at Workplace", "/programmes/posh-workshop"]] }] : []),
+  ...(SHOW_INITIATIVE ? [{ label: "Programmes", href: "/programmes", items: [["Governance and Workplace Dignity Initiative 2027", "/programmes"]] }] : []),
+  // Phase II: goes live 2 Jan 2027 (see src/lib/release.js).
+  ...(SHOW_WORKSHOP ? [{ label: "Professional Practice and Learning", href: "/programmes/posh-workshop", items: [["Strategic Capacity Building Workshop on Prevention of Sexual Harassment of Women at Workplace", "/programmes/posh-workshop"]] }] : []),
 ];
 
 // PDF pages 23-26 (the deck's "Impact number" pages). Page 43 labels the PoSH participation list "60+ organisations"; page 26, the stats page, says 70+ and is the figure used.
@@ -148,7 +149,7 @@ export const PARTNER_GROUPS = [
 
 // PDF pages 35-42. Dates are the deck's, except the two flagships the deck dates to late 2026 (TNNLU dialogue series, PoSH PRO): her events sheet dates both to 2025 (events 46, 2) and the sheet is followed. `more` holds what the deck's poster pages show (exact dates, speakers, takeaways, participant profile).
 export const FLAGSHIPS = [
-  { when: "2027", eventsOnly: true, upcoming: true, title: "Governance and Workplace Dignity Initiative: Safe Workplaces, Responsible Global Supply Chains", text: "Building Institutional Capacity and strengthening systems for the Prevention, Protection and Redressal of Gender-Based Violence and Workplace Sexual Harassment.", img: "/img/gwdi-poster.webp" },
+  { when: "2027", gate: "initiative", eventsOnly: true, upcoming: true, title: "Governance and Workplace Dignity Initiative: Safe Workplaces, Responsible Global Supply Chains", text: "Building Institutional Capacity and strengthening systems for the Prevention, Protection and Redressal of Gender-Based Violence and Workplace Sexual Harassment.", img: "/img/gwdi-poster.webp" },
   { when: "13 November 2026", title: "PoSH Governance Review, Annual Reporting and Strategic Planning: Year-end Consultation and Governance Masterclass", text: "A strategic learning journey for organisations committed to stronger governance and safer workplaces.", img: "/img/ev/47-2.webp", img2: "/img/ev/47-3.webp", pos: "center 20%", homeImg: "/img/ev/47-7.webp",
     more: {
       facts: ["13 November 2026, 2:00 to 4:00 PM IST, online", "Q4: Dialogue, reflection and action"],

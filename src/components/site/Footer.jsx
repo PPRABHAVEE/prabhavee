@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { SITE } from "@/content/site";
+import { SHOW_INITIATIVE } from "@/lib/release";
 import { LinkedInIcon, MailIcon } from "@/components/site/Icons";
 
 // Footer: brand row (logo, strapline, contact icons), three equal columns (Explore, Get in touch, Opportunities), legal row.
@@ -28,7 +29,7 @@ export default function Footer() {
               <li><Link href="/services">Services</Link></li>
               <li><Link href="/whoWeServe">Who we serve</Link></li>
               <li><Link href="/events">Events</Link></li>
-              <li><Link href="/programmes">Programmes</Link></li>
+              {SHOW_INITIATIVE ? <li><Link href="/programmes">Programmes</Link></li> : null}
               <li><Link href="/resources">Resources</Link></li>
               <li><Link href="/people/founder">Founder</Link></li>
               <li><Link href="/contact">Contact us</Link></li>

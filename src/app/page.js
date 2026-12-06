@@ -7,6 +7,7 @@ import PillarsGraphic from "@/components/site/PillarsGraphic";
 import JourneyStrip from "@/components/site/JourneyStrip";
 import { LogoRow, Credentials } from "@/components/site/TrustStrip";
 import { SITE, ENQUIRY, SERVICES, STATS, INDUSTRIES, FLAGSHIPS, PARTNER_GROUPS, FOUNDER, PILLARS, PILLAR_DETAIL } from "@/content/site";
+import { SHOW_INITIATIVE } from "@/lib/release";
 import BannerSlider from "@/components/site/BannerSlider";
 import Img from "@/components/site/Img";
 import Orbit from "@/components/site/Orbit";
@@ -14,9 +15,9 @@ import IntersectionGraphic from "@/components/site/IntersectionGraphic";
 
 // Home page banners, in the order she asked for. The visitor moves between them with the arrows.
 const BANNERS = [
-  { img: "/img/gwdi-banner-2027.webp", href: "/programmes", alt: "Governance and Workplace Dignity Initiative. Safe Workplaces, Responsible Global Supply Chains. January–February 2027: application for annual programme.",
+  ...(SHOW_INITIATIVE ? [{ img: "/img/gwdi-banner-2027.webp", href: "/programmes", alt: "Governance and Workplace Dignity Initiative. Safe Workplaces, Responsible Global Supply Chains. January–February 2027: application for annual programme.",
     eyebrow: "Annual Programme 2027", title: "Governance & Workplace Dignity Initiative", lead: "Safe Workplaces, Responsible Global Supply Chains",
-    text: "A multi-stakeholder action advancing safe, equitable and accountable workplaces through professional learning, institutional capacity building, collaboration and policy engagement.", action: "View the programme" },
+    text: "A multi-stakeholder action advancing safe, equitable and accountable workplaces through professional learning, institutional capacity building, collaboration and policy engagement.", action: "View the programme" }] : []),
   { img: "/img/banner-bbg-2026.webp", href: "/docs/building-better-governance-2026.pdf", alt: "Annual Roundtable 2026. Safe Workplaces by Design: A Leadership Imperative in Risk Governance. Mid-year PoSH review consultation and training",
     eyebrow: "Annual Roundtable 2026", title: "Safe Workplaces by Design", lead: "A Leadership Imperative in Risk Governance",
     text: "Building stronger workplace governance by fostering consultation, transparency, and shared accountability.", action: "Read the outcomes report (PDF)" },
