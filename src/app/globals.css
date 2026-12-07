@@ -2527,3 +2527,8 @@ body:has(#panel-open-registration:not([hidden])) .pg-lead-actions .pg-register {
 .pw-nums li::before { content: counter(pwn) "."; flex: none; min-width: 26px; font-weight: 800; color: var(--red-ink); }
 .pw-static-banner { margin: 36px 0 0; background: var(--red-ink); color: #fff; text-align: center; padding: 14px 20px; font-size: 17px; letter-spacing: .02em; }
 .pw-fee .pg-fee-label { display: block; font-size: 14px; color: var(--muted); }
+
+/* review round 7 Dec 2026: compact workshop page, red FAQ borders */
+.pw-ticker ~ .sec, .pw-ticker ~ section.sec { --sec-y: clamp(30px, 3.2vw, 44px); --head-gap: clamp(16px, 1.8vw, 24px); }
+.pw-circles { margin-top: 18px; }
+.pw-faq details { border: 1px solid var(--red-ink); border-left: 3px solid var(--red-ink); }

@@ -97,18 +97,18 @@ export const OPEN_REGISTRATION = [
 export const WORKSHOP = {
   name: "A 2-Day Strategic Capacity Building Workshop on Prevention of Sexual Harassment of Women at Workplace",
   positioning: "Building professional competence in statutory implementation and inquiry practice. Upholding procedural fairness in workplace sexual harassment redressal.",
-  audienceLine: "For Internal Committee Members, External Members, Prevention of Sexual Harassment of Women at Workplace Practitioners and Allied Professionals, Consultants and Compliance Professionals.",
+  audienceLine: "For Internal Committee Members, External Members, Prevention of Sexual Harassment of Women at Workplace Practitioners and Allied Professionals, Consultants, Ethics and Compliance Professionals.",
   ctaLine: "Professional training, advanced workshops, practitioner development and capacity building.",
   about: [
     "A practical, strategic capacity-building workshop designed to strengthen the Internal Committee’s capacity to effectively handle complaints of sexual harassment in accordance with statutory requirements, while sensitively applying and balancing the principles of natural justice, confidentiality, workplace ethics, and organisational risk management.",
     "The programme emphasises procedural fairness, informed decision-making, and accountable redressal mechanisms to strengthen institutional trust and workplace governance. The initiative offers practitioners, external members, consultants and compliance professionals an opportunity to deepen understanding of statutory implementation, strengthen inquiry-related competencies, and develop a more informed approach to advising organisations on complaint redressal, procedural fairness and institutional accountability.",
   ],
-  valueLine: "Strengthening legal understanding, inquiry competence and professional capabilities for effective statutory implementation and procedurally fair workplace sexual harassment redressal.",
+  valueLine: "Strengthen legal understanding, inquiry competence and professional capabilities for effective statutory implementation and procedurally fair workplace sexual harassment redressal.",
   circles: [
-    ["Internal Committee Members and Presiding Officers", "Strengthening understanding of statutory duties, roles and responsibilities, inquiry procedures, evidence assessment and reasoned recommendations."],
-    ["External Members", "Strengthening independent oversight, impartiality and the application of natural justice and procedural fairness in workplace sexual harassment inquiries."],
+    ["Internal Committee Members and Presiding Officers", "Understand statutory duties, roles and responsibilities, inquiry procedures, evidence assessment and reasoned recommendations."],
+    ["External Members", "Strengthen independent oversight, impartiality and the application of natural justice and procedural fairness in workplace sexual harassment inquiries."],
     ["Prevention of Sexual Harassment of Women at Workplace Practitioners and Allied Professionals", "Legal and professional practice for Lawyers, HR professionals, gender justice practitioners, researchers and NGO/ CSO professionals working on women's rights, gender-based violence, workplace safety, and the protection of women and rights workers in blue-collar occupations and informal employment."],
-    ["Consultants and Compliance Professionals", "Building advisory and implementation capabilities to support organisational compliance, strengthen policies and procedures, and improve institutional redressal mechanisms."],
+    ["Consultants, Ethics and Compliance Professionals", "Build advisory and implementation capabilities to support organisational compliance, strengthen policies and procedures, and improve institutional redressal mechanisms."],
   ],
   facts: [["Mode", "Online"], ["Training dates", "25–26 February 2027"], ["Total duration of 2-day programme", "5 hours"], ["Assessment", "Live on the second day of the programme"], ["Certificate of completion", "Yes"], ["Cohort size", "Limited to 10 participants"]],
   fee: "INR 3500/-",
