@@ -107,7 +107,7 @@ export const WORKSHOP = {
   circles: [
     ["Internal Committee Members and Presiding Officers", "Understand statutory duties, roles and responsibilities, inquiry procedures, evidence assessment and reasoned recommendations."],
     ["External Members", "Strengthen independent oversight, impartiality and the application of natural justice and procedural fairness in workplace sexual harassment inquiries."],
-    ["Prevention of Sexual Harassment of Women at Workplace Practitioners and Allied Professionals", "Legal and professional practice for Lawyers, HR professionals, gender justice practitioners, researchers and NGO/ CSO professionals working on women's rights, gender-based violence, workplace safety, and the protection of women and rights workers in blue-collar occupations and informal employment."],
+    ["Prevention of Sexual Harassment of Women at Workplace Practitioners and Allied Professionals", "Legal and professional practice for Lawyers, HR professionals, gender justice practitioners, researchers and NGO/ CSO professionals working on women's rights, gender-based violence, workplace safety, and the protection of women and rights of workers in blue-collar occupations and informal employment."],
     ["Consultants, Ethics and Compliance Professionals", "Build advisory and implementation capabilities to support organisational compliance, strengthen policies and procedures, and improve institutional redressal mechanisms."],
   ],
   facts: [["Mode", "Online"], ["Training dates", "25–26 February 2027"], ["Total duration of 2-day programme", "5 hours"], ["Assessment", "Live on the second day of the programme"], ["Certificate of completion", "Yes"], ["Cohort size", "Limited to 10 participants"]],
