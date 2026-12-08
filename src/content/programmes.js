@@ -14,7 +14,7 @@ export const PAYMENT_LINE = ["Scan the QR Code to pay for the programme / OR req
 export const INITIATIVE = {
   name: "Governance and Workplace Dignity Initiative",
   tagline: "A multi-stakeholder action advancing safe, equitable and accountable workplaces through professional learning, institutional capacity building, collaboration and policy engagement.",
-  headline: "Application for Annual Programme: January–February 2027",
+  headline: "Early Registration Now Open. Application for Annual Programme: January–February 2027",
   programme: "Safe Workplaces, Responsible Global Supply Chains",
   positioning: "Building Institutional Capacity and strengthening systems for the Prevention, Protection and Redressal of Gender-Based Violence and Workplace Sexual Harassment.",
 };
