@@ -22,7 +22,7 @@ export const NAV = [
   { label: "People", href: "/people/founder", items: [["Founder", "/people/founder"], ["Consultants & alumni", "/people/consultant"]] },
   { label: "Engagements", href: "/events", items: [["Events", "/events"], ["Resources", "/resources"]] },
   ...(SHOW_INITIATIVE ? [{ label: "Programmes", href: "/programmes", items: [["Governance and Workplace Dignity Initiative 2027", "/programmes"]] }] : []),
-  // Phase II: goes live 2 Jan 2027 (see src/lib/release.js).
+  // Phase II: goes live 17 Dec 2026 (see src/lib/release.js).
   ...(SHOW_WORKSHOP ? [{ label: "Professional Practice and Learning", href: "/programmes/posh-workshop", items: [["Strategic Capacity Building Workshop on Prevention of Sexual Harassment of Women at Workplace", "/programmes/posh-workshop"]] }] : []),
 ];
 

@@ -7,7 +7,7 @@ Held pages sit in `src/app/_hold/` (a private folder, so they are not built) and
 | Release | Branch | What it does |
 | --- | --- | --- |
 | 9 Dec 2026 (night) | `release/9-dec-initiative` | Governance and Workplace Dignity Initiative page, Programmes nav tab, footer link, home banner, events card, brochure, sitemap |
-| 2 Jan 2027 (morning) | `release/2-jan-workshop` | "Professional Practice and Learning" tab and the 2-Day Strategic Capacity Building Workshop page (branched from the 9 Dec branch, so merge that one first) |
+| 17 Dec 2026 (morning) | `release/17-dec-workshop` | "Professional Practice and Learning" tab and the 2-Day Strategic Capacity Building Workshop page (branched from the 9 Dec branch, so merge that one first) |
 
 To launch: merge the branch into `main` on the day, run `npm run build`, deploy `out/` by hand.
 Preview (everything visible, noindex): `sh scripts/build-preview.sh`, then deploy `out/` to the preview project.
