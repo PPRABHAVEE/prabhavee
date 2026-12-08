@@ -219,7 +219,7 @@ export const MEGA = {
 // ---------------------------------------------------------------- trust signals (deck slides 4, 6, 7, 47; events sheet; brochure)
 export const CREDENTIALS = [
   { k: "Registered", v: "Ministry of Women & Child Development, Government of India" },
-  { k: "Empanelled", v: "New Delhi Institute of Management for prevention of sexual harassment of women at workplace training and capacity building" },
+  { k: "Empanelled", v: "New Delhi Institute of Management for Prevention of Sexual Harassment of Women at Workplace training and capacity building" },
   { k: "Previously", v: "Member of the Anti-Corruption Collective Action Working Group, UN Global Compact Network India (2022–2025)" },
   { k: "Contributor", v: "GRI standards consultations, UN Working Group on Business and Human Rights, European Commission" },
   { k: "Advocate (non-practising)", v: "Registered with the Bar Council of Delhi" },
