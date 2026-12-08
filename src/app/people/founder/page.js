@@ -86,7 +86,7 @@ export default function Founder() {
       <section className="sec sec--mist fd fd-cred">
         <div className="wrap">
           <div className="sec-head"><div><span className="eyebrow">Credentials</span><h2>Registered. Empanelled. Contributing.</h2></div></div>
-          <Credentials />
+          <Credentials smallPhrase />
         </div>
       </section>
 

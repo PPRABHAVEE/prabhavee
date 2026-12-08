@@ -23,11 +23,14 @@ export function LogoRow({ title = "Strategic collaborations" }) {
   );
 }
 
-export function Credentials() {
+// smallPhrase: the Founder page writes this phrase in small letters (her request); Home and About keep capitals.
+const PHRASE = "Prevention of Sexual Harassment of Women at Workplace";
+
+export function Credentials({ smallPhrase = false }) {
   return (
     <dl className="cred">
       {CREDENTIALS.map((c) => (
-        <div key={c.k}><dt>{c.k}</dt><dd>{c.v}</dd></div>
+        <div key={c.k}><dt>{c.k}</dt><dd>{smallPhrase ? c.v.replace(PHRASE, PHRASE.toLowerCase()) : c.v}</dd></div>
       ))}
     </dl>
   );
