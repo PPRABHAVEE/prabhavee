@@ -8,6 +8,7 @@ export const metadata = pageMeta("2-Day Strategic Capacity Building Workshop", "
 
 const ICONS = [Monitor, CalendarDays, Clock, ClipboardCheck, Award, Users];
 const Head = ({ eyebrow, title, ul }) => <div className="sec-head"><div><span className="eyebrow">{eyebrow}</span><h2>{ul ? <span className="pw-ul">{title}</span> : title}</h2></div></div>;
+const Nums = ({ items }) => <ol className="pw-nums">{items.map((x) => <li key={x}>{x}</li>)}</ol>;
 const Ticks = ({ items }) => <ul className="pg-ticks">{items.map((x) => <li key={x}><Check size={18} aria-hidden="true" />{x}</li>)}</ul>;
 
 export default function PoshWorkshop() {
@@ -40,6 +41,10 @@ export default function PoshWorkshop() {
         <div className="wrap">
           <dl className="pg-facts">{WORKSHOP.facts.map(([k, v], i) => { const I = ICONS[i]; return <div key={k}><I size={24} aria-hidden="true" /><dt>{k}</dt><dd>{v}</dd></div>; })}</dl>
           <p className="pg-after">{WORKSHOP.datesNote}</p>
+          <details className="reveal pw-fee">
+            <summary className="btn btn--red"><span className="reveal-show">View fee</span><span className="reveal-hide">Hide fee</span><span className="sr-only"> for the workshop</span></summary>
+            <b>{WORKSHOP.fee}</b><span className="pg-fee-label">Programme fee</span>
+          </details>
         </div>
       </section>
 
@@ -84,12 +89,12 @@ export default function PoshWorkshop() {
           <div>
             <span className="eyebrow">Method</span>
             <h2>Training methodology.</h2>
-            <Ticks items={WORKSHOP.methods} />
+            <Nums items={WORKSHOP.methods} />
           </div>
           <div>
             <span className="eyebrow">Outcome</span>
             <h2>Expected outcome of the programme.</h2>
-            <Ticks items={WORKSHOP.outcomes} />
+            <Nums items={WORKSHOP.outcomes} />
             <h2 className="pg-sub">Participant toolkit</h2>
             <Ticks items={WORKSHOP.toolkit} />
           </div>
@@ -98,9 +103,9 @@ export default function PoshWorkshop() {
 
       <section className="sec sec--mist">
         <div className="wrap">
-          <Head eyebrow="Participants" title="Who should participate." ul />
+          <Head eyebrow="Participants" title="Who should participate." />
           <ul className="pg-tiles">{WORKSHOP.participants.map((x) => <li key={x}>{x}</li>)}</ul>
-          <p className="pg-after"><b>Target industries and sectors:</b> All</p>
+          <p className="pw-static-banner"><b>Target industries and sectors:</b> All</p>
         </div>
       </section>
 
@@ -119,7 +124,7 @@ export default function PoshWorkshop() {
           {WORKSHOP_FAQ.map(([q, paras, list]) => (
             <details key={q}>
               <summary>{q}</summary>
-              {paras.map((p) => <p key={p}>{p}</p>)}
+              {paras.map((p) => <p key={p}>{p.split(/(\[\[.*?\]\])/).map((t, k) => t.startsWith("[[") ? <span key={k} className="pw-ul">{t.slice(2, -2)}</span> : t)}</p>)}
               {list ? <Ticks items={list} /> : null}
             </details>
           ))}
