@@ -15,13 +15,13 @@ const VIDS = [
 ];
 const BROCHURES = [["P/ PRABHAVEE brochure", "Empowering organisations through strategic advisory, capacity building, facilitation and strategic programmes.", "prabhavee-brochure.pdf"], ["PoSH: advisory, training, compliance & litigation support", "End-to-end PoSH support for workplaces.", "prabhavee-posh-brochure.pdf"]];
 const REPORTS = [
+  ["Beyond Compliance Consultation Outcome Report 2026", "PoSH Governance Review, Annual Reporting and Strategic Planning: Year-end Consultation and Governance Masterclass, 13 November 2026.", "beyond-compliance-consultation-outcomes-report-2026.pdf", "P/ PRABHAVEE · 2026"],
   ["Building Better Governance: Consultation Outcomes Report", "Mid-year PoSH review: Safe Workplaces by Design · P/ PRABHAVEE · August 2026.", "building-better-governance-2026.pdf", "P/ PRABHAVEE · 2026"],
   ["GCNI ACCA Project Impact Report", "Global Compact Network India · June 2025 · Siemens Integrity Initiative. Anumita contributed to country network surveys and interviews as a working-group member.", "gcni-acca-project-impact-report-2025.pdf", "GCNI · 2025", "https://globalcompact.in/wp-content/uploads/2025/06/GCNI-TFR-Project-Impact-Report.pdf"],
   ["Anti-Corruption Collective Action Playbook Training: Workshop Report", "UN Global Compact Network India · September 2022. Anumita participated in the training.", "acca-playbook-workshop-report-2022.pdf", "UNGCNI · 2022"],
 ];
 const REPORT_UPDATES = [
   { title: "Report: 8th United Nations Responsible Business and Human Rights Forum, Asia-Pacific 2026", description: "Upcoming report · 2026", upcoming: true, links: [["Visit the Forum", "https://www.rbhrforum.com/"]] },
-  { title: "Consultation Outcome Report: PoSH Governance Review, Annual Reporting and Strategic Planning: Year-end Consultation and Governance Masterclass, 2026", description: "Upcoming report · Masterclass on 13 November 2026", upcoming: true, links: [] },
   { title: "A/81/180: Report of the Working Group on the issue of human rights and transnational corporations and other business enterprises - Corporate governance, business and human rights", description: "Working Group on Business and Human Rights · 2026. P/ PRABHAVEE contributed to the call for inputs for the thematic report.", links: [["View thematic reports", "https://www.ohchr.org/en/special-procedures/wg-business/thematic-reports"], ["View the call for inputs", "https://www.ohchr.org/en/calls-for-input/2026/call-inputs-report-corporate-governance-business-and-human-rights-81st-session"]] },
 ];
 const EXT = [
