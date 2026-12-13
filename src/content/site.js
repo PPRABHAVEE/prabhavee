@@ -23,7 +23,7 @@ export const NAV = [
   { label: "Engagements", href: "/events", items: [["Events", "/events"], ["Resources", "/resources"]] },
   ...(SHOW_INITIATIVE ? [{ label: "Programmes", href: "/programmes", items: [["Governance and Workplace Dignity Initiative 2027", "/programmes"]] }] : []),
   // Phase II: goes live 17 Dec 2026 (see src/lib/release.js).
-  ...(SHOW_WORKSHOP ? [{ label: "Professional Practice and Learning", href: "/programmes/posh-workshop", items: [["Strategic Capacity Building Workshop on Prevention of Sexual Harassment of Women at Workplace", "/programmes/posh-workshop"]] }] : []),
+  ...(SHOW_WORKSHOP ? [{ label: "Professional Practice and Learning", href: "/programmes/posh-workshop", items: [["Strategic Capacity Building Workshop on Prevention of Sexual Harassment of Women at Workplace 2027", "/programmes/posh-workshop"]] }] : []),
 ];
 
 // PDF pages 23-26 (the deck's "Impact number" pages). Page 43 labels the PoSH participation list "60+ organisations"; page 26, the stats page, says 70+ and is the figure used.
