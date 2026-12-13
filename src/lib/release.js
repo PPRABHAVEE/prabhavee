@@ -5,4 +5,4 @@
 // The review preview (NEXT_PUBLIC_REVIEW_PREVIEW=1) always shows both.
 const PREVIEW = process.env.NEXT_PUBLIC_REVIEW_PREVIEW === "1";
 export const SHOW_INITIATIVE = true;
-export const SHOW_WORKSHOP = PREVIEW || false;
+export const SHOW_WORKSHOP = true;
