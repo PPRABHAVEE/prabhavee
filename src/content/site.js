@@ -29,7 +29,7 @@ export const NAV = [
 // PDF pages 23-26 (the deck's "Impact number" pages). Page 43 labels the PoSH participation list "60+ organisations"; page 26, the stats page, says 70+ and is the figure used.
 export const STATS = {
   network: [
-    { n: "1170+", t: "individuals trained" },
+    { n: "1220+", t: "individuals trained" },
     { n: "20", t: "CSOs, NGOs and social impact start-ups" },
     { n: "125+", pre: "network of", t: "academicians, consultants and policy experts" },
     { n: "90+", t: "organisations empowered through PoSH training" },

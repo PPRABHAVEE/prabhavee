@@ -7,7 +7,7 @@ import PillarsGraphic from "@/components/site/PillarsGraphic";
 import JourneyStrip from "@/components/site/JourneyStrip";
 import { LogoRow, Credentials } from "@/components/site/TrustStrip";
 import { SITE, ENQUIRY, SERVICES, STATS, INDUSTRIES, FLAGSHIPS, PARTNER_GROUPS, FOUNDER, PILLARS, PILLAR_DETAIL } from "@/content/site";
-import { SHOW_INITIATIVE } from "@/lib/release";
+import { SHOW_INITIATIVE, SHOW_WORKSHOP } from "@/lib/release";
 import BannerSlider from "@/components/site/BannerSlider";
 import Img from "@/components/site/Img";
 import Orbit from "@/components/site/Orbit";
@@ -21,6 +21,9 @@ const BANNERS = [
   { img: "/img/banner-beyond-compliance-2026.webp", href: "/docs/beyond-compliance-consultation-outcomes-report-2026.pdf", alt: "Beyond Compliance. PoSH Governance Review, Annual Reporting and Strategic Planning: Year-end Consultation and Governance Masterclass. Consultation Outcome Report, November 2026",
     eyebrow: "Consultation Outcome Report 2026", title: "Beyond Compliance", lead: "PoSH Governance Review, Annual Reporting and Strategic Planning",
     text: "Year-end Consultation and Governance Masterclass, 13 November 2026.", action: "Read the report (PDF)" },
+  ...(SHOW_WORKSHOP ? [{ img: "/img/banner-posh-workshop-2027.webp", href: "/programmes/posh-workshop", alt: "A 2-day Strategic Capacity Building Workshop on Prevention of Sexual Harassment of Women at Workplace (2027). 25-26 February 2027, online. Fee INR 3500. Cohort size 10.",
+    eyebrow: "Workshop 2027", title: "2-day Strategic Capacity Building Workshop", lead: "Prevention of Sexual Harassment of Women at Workplace",
+    text: "25-26 February 2027, online. Registration closes 24 February 2027.", action: "View the workshop" }] : []),
   { img: "/img/banner-bbg-2026.webp", href: "/docs/building-better-governance-2026.pdf", alt: "Annual Roundtable 2026. Safe Workplaces by Design: A Leadership Imperative in Risk Governance. Mid-year PoSH review consultation and training",
     eyebrow: "Annual Roundtable 2026", title: "Safe Workplaces by Design", lead: "A Leadership Imperative in Risk Governance",
     text: "Building stronger workplace governance by fostering consultation, transparency, and shared accountability.", action: "Read the outcomes report (PDF)" },

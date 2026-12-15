@@ -47,10 +47,14 @@ export default function Posh() {
             <div><b>34</b><span>participants at the Mid-Year PoSH Review: Safe Workplaces by Design (July) and PoSH Governance Review, Annual Reporting and Strategic Planning: Year-end Consultation and Governance Masterclass (November)</span></div>
             <div><b>6</b><span>PoSH Programmes: From Compliance to Governance, 2025–26</span></div>
           </div>
-          <div className="posh-progs posh-progs--one">
+          <div className="posh-progs">
             <article className="posh-prog posh-prog--poster">
               <Img src="/img/banner-governance-poster.webp" alt="Poster: Annual Roundtable 2026, Safe Workplaces by Design, a leadership imperative in risk governance" sizes="(max-width: 880px) 60vw, 200px" />
               <div><h3>Mid-year PoSH review consultation</h3><p>Reframes PoSH as a strategic governance priority rather than a compliance obligation, exploring workplace grey zones, organisational risk areas and Internal Committee accountability. Examines PoSH through an ESG and BRSR lens, highlighting its growing relevance as investor-visible governance data and a measure of organisational responsibility and accountability.</p><a className="link" href="/docs/building-better-governance-2026.pdf" target="_blank" rel="noopener">Read the outcomes report (PDF)</a></div>
+            </article>
+            <article className="posh-prog posh-prog--poster">
+              <Img src="/img/covers/beyond-compliance-consultation-outcomes-report-2026.webp" alt="Cover: Beyond Compliance Consultation Outcome Report 2026" sizes="(max-width: 880px) 60vw, 200px" />
+              <div><h3>Year-end consultation and governance masterclass</h3><p>PoSH Governance Review, Annual Reporting and Strategic Planning, held on 13 November 2026. Helps organisations move beyond routine compliance and review their PoSH governance framework before the close of the reporting cycle.</p><a className="link" href="/docs/beyond-compliance-consultation-outcomes-report-2026.pdf" target="_blank" rel="noopener">Read the outcomes report (PDF)</a></div>
             </article>
           </div>
         </div>
