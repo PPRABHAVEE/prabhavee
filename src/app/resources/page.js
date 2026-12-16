@@ -13,7 +13,7 @@ const VIDS = [
   ["Young Leaders Council, AIMA", "IBE52ZSN69U", "Online session: India’s Economic Growth: Powered by Innovation and Fair Play (moderator, 2025)"],
   ["Centre for Business and Human Rights, TNNLU", "3776A3TawDs", "Multi-stakeholder dialogue series: Local Economies, Global Values: MSMEs Driving Gender Equity in South India (2025)"],
 ];
-const BROCHURES = [["P/ PRABHAVEE brochure", "Empowering organisations through strategic advisory, capacity building, facilitation and strategic programmes.", "prabhavee-brochure.pdf"], ["PoSH: advisory, training, compliance & litigation support", "End-to-end PoSH support for workplaces.", "prabhavee-posh-brochure.pdf"]];
+const BROCHURES = [["PoSH: advisory, training, compliance & litigation support", "End-to-end PoSH support for workplaces.", "prabhavee-posh-brochure.pdf"]];
 const REPORTS = [
   ["Beyond Compliance Consultation Outcome Report 2026", "PoSH Governance Review, Annual Reporting and Strategic Planning: Year-end Consultation and Governance Masterclass, 13 November 2026.", "beyond-compliance-consultation-outcomes-report-2026.pdf", "P/ PRABHAVEE · 2026"],
   ["Building Better Governance: Consultation Outcomes Report", "Mid-year PoSH review: Safe Workplaces by Design · P/ PRABHAVEE · August 2026.", "building-better-governance-2026.pdf", "P/ PRABHAVEE · 2026"],

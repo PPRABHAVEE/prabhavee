@@ -316,7 +316,7 @@ export const ENQUIRY_ALIASES = {
 
 // ---- Founder page (kept from the live site per her reply of 16 Oct 2026: areas of expertise, awards and recognitions, academic and professional credentials)
 export const FOUNDER_MORE = {
-  expertise: ["Strategic partnerships and new opportunities", "Organisational development and strategic consulting", "Non-profit board leadership", "Leadership and team-building", "Multi-disciplinary and cross-functional team leadership", "Stakeholder engagement and strategic initiatives", "Training and capacity-building", "Communication, outreach and knowledge management"],
+  expertise: ["Strategic partnerships and new opportunities", "Organisational development and strategic consulting", "Non-profit board leadership", "Leadership and team-building", "Multi-disciplinary and cross-functional team leadership", "Stakeholder engagement and strategic initiatives", "Institutional capacity building and knowledge partnerships", "Strategic communication, outreach and knowledge management", "Strategic advisory and policy engagement", "Market positioning and brand strategy"],
   awards: [
     "CEO Award for exemplifying the core value of “Make It Better”, Tax, Accounting & Legal Publishing Team, for exceeding revenue targets in H1 2018 (Wolters Kluwer India, 2018)",
     "Best Product Launch of the Year 2017 (Wolters Kluwer India)",

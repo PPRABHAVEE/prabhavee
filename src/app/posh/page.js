@@ -54,7 +54,7 @@ export default function Posh() {
             </article>
             <article className="posh-prog posh-prog--poster">
               <Img src="/img/covers/beyond-compliance-consultation-outcomes-report-2026.webp" alt="Cover: Beyond Compliance Consultation Outcome Report 2026" sizes="(max-width: 880px) 60vw, 200px" />
-              <div><h3>Year-end consultation and governance masterclass</h3><p>PoSH Governance Review, Annual Reporting and Strategic Planning, held on 13 November 2026. Helps organisations move beyond routine compliance and review their PoSH governance framework before the close of the reporting cycle.</p><a className="link" href="/docs/beyond-compliance-consultation-outcomes-report-2026.pdf" target="_blank" rel="noopener">Read the outcomes report (PDF)</a></div>
+              <div><h3>Year-end consultation and governance masterclass</h3><p>PoSH Governance Review, Annual Reporting and Strategic Planning, held on 13 November 2026. Enables organisations to strengthen institutional governance and processes, improve the quality and credibility of annual reporting, and translate organisational priorities into a clear, actionable roadmap for the year ahead.</p><a className="link" href="/docs/beyond-compliance-consultation-outcomes-report-2026.pdf" target="_blank" rel="noopener">Read the outcomes report (PDF)</a></div>
             </article>
           </div>
         </div>
