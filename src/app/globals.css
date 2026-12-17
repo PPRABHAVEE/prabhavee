@@ -2532,3 +2532,62 @@ body:has(#panel-open-registration:not([hidden])) .pg-lead-actions .pg-register {
 .pw-ticker ~ .sec, .pw-ticker ~ section.sec { --sec-y: clamp(30px, 3.2vw, 44px); --head-gap: clamp(16px, 1.8vw, 24px); }
 .pw-circles { margin-top: 18px; }
 .pw-faq details { border: 1px solid var(--red-ink); border-left: 3px solid var(--red-ink); }
+
+/* ---------- header fit (17 Dec 2026): the new long "Professional Practice and Learning" tab made the menu wrap on laptop widths,
+   dropping the dropdown arrows under the labels. Keep every label on one line and make room by stacking the tagline under the logo. ---------- */
+@media (min-width: 881px) {
+  .nav > a, .nav .dd > a { white-space: nowrap; }
+  .nav { flex: none; }
+}
+@media (min-width: 881px) and (max-width: 1439px) {
+  .nav { gap: 16px; font-size: 13px; }
+  .nav .dd > a::after { margin-left: 6px; }
+  .nav > a.btn { padding: 10px 16px; margin-left: 0; }
+  .site-header .brand { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .site-header .brand-strap { padding-left: 0; border-left: 0; font-size: 9px; letter-spacing: .1em; }
+}
+@media (min-width: 1024px) and (max-width: 1099px) {
+  .nav { gap: 13px; font-size: 12.5px; }
+  .site-header .brand-strap { display: none; }
+}
+
+/* tablet band 881-1023px: the full menu cannot fit beside the logo, so use the same slide-down menu as phones */
+@media (min-width: 881px) and (max-width: 1023px) {
+  :root { --header-h: 76px; }
+  .menu-btn { display: block; }
+  .nav { display: none; position: absolute; top: var(--header-h); left: 0; right: 0; background: #fff; flex-direction: column; align-items: stretch; gap: 0; padding: 12px 24px 28px; border-bottom: 1px solid var(--line); font-size: 17px; max-height: calc(100vh - var(--header-h)); overflow-y: auto; }
+  .nav.open { display: flex; }
+  .nav > a, .nav .dd > a { padding: 14px 0; border-bottom: 1px solid var(--line-soft); }
+  .nav .dd { display: block; height: auto; }
+  .nav .dd > a::after { display: none; }
+  .nav .sub { visibility: visible; opacity: 1; transform: none; pointer-events: auto; transition: none; position: static; border: 0; box-shadow: none; padding: 0 0 6px 14px; min-width: 0; }
+  .nav .sub a { padding: 9px 0; font-size: 16px; }
+  .nav .btn { margin-top: 18px; }
+  .nav .mega { visibility: visible; opacity: 1; transform: none; pointer-events: auto; transition: none; position: static; box-shadow: none; border: 0; }
+  .mega-in { width: auto; padding: 0 0 8px 14px; }
+  .mega-intro, .mega-foot { display: none; }
+  .mega-cols { grid-template-columns: 1fr; gap: 4px; }
+  .mega-h { border: 0; padding: 14px 0 2px; margin: 0; }
+  .nav .mega-cols a { border: 0; padding: 8px 0; font-size: 16px; }
+  .menu-btn { min-height: 44px; padding: 10px 20px; letter-spacing: .02em; }
+  .nav { padding: 6px 20px 0; height: calc(100dvh - var(--header-h)); max-height: none; font-size: 18px; box-shadow: 0 24px 40px #0002; }
+  .nav > a:not(.btn), .nav .dd > a { display: block; width: 100%; padding: 17px 0; font-size: 18px; font-weight: 600; border-bottom: 1px solid var(--line-soft); box-shadow: none; }
+  .nav > a:not(.btn):hover, .nav .dd:hover > a, .nav .dd:focus-within > a { box-shadow: none; }
+  .nav a[aria-current="page"] { box-shadow: none; color: var(--green); }
+  .nav .dd { border-bottom: 1px solid var(--line); }
+  .nav .dd > a { border-bottom: 0; padding-bottom: 6px; }
+  .nav .sub { padding: 0 0 12px 4px; }
+  .nav .sub a { padding: 10px 0 10px 14px; font-size: 16px; font-weight: 500; border: 0; border-left: 2px solid var(--line); color: #2c352f; box-shadow: none; }
+  .nav .sub a:hover, .nav .sub a[aria-current="page"] { box-shadow: none; border-left-color: var(--red); background: none; color: var(--green); }
+  .nav .sub a + a { margin-top: 2px; }
+  .mega-in { padding: 0 0 12px 4px; }
+  .mega-h { min-height: 0; display: block; padding: 14px 0 6px 14px; font-size: 11.5px; }
+  .nav .mega-cols a { padding: 10px 0 10px 14px; border-left: 2px solid var(--line); font-size: 16px; }
+  .nav .mega-cols a::after { display: none; }
+  .nav .mega-cols a:hover { padding-left: 14px; border-left-color: var(--red); }
+  .nav .mega-cols a[aria-current="page"] { border-left-color: var(--red); }
+  .nav > a.btn { position: sticky; bottom: 0; margin: 16px 0 0; padding: 16px; width: 100%; font-size: 16px; box-shadow: 0 -14px 16px -6px #fff; }
+  .nav::after { content: ""; flex: none; height: 24px; }
+  .nav > a, .nav .dd > a { white-space: normal; }
+  .nav { flex: initial; }
+}
