@@ -22,22 +22,24 @@
  },
  {
   "n": 68,
-  "title": "2-Day Capacity Building Workshop on Prevention of Sexual Harassment of Women at Workplace (PoSH) for Internal Committee Members, External Members, Compliance Consultants & Practitioners",
+  "title": "2-Day Strategic Capacity Building Workshop on Prevention of Sexual Harassment of Women at Workplace 2027",
   "detail": [],
   "year": "2027",
   "yearSort": 2027,
   "type": "Training & capacity building",
   "category": "Training & capacity building",
   "role": "Organiser and facilitator",
-  "photoFlag": "N",
-  "photo": null,
-  "photos": [],
+  "photoFlag": "Y",
+  "photo": "/img/banner-posh-workshop-2027.webp",
+  "photos": [
+   "/img/banner-posh-workshop-2027.webp"
+  ],
   "links": [
    "/programmes/posh-workshop"
   ],
   "upcoming": true,
-  "description": "Online, February / March 2027.",
-  "hidden": true
+  "description": "Online, 25–26 February 2027. Registration closes 24 February 2027.",
+  "gate": "workshop"
  },
  {
   "n": 71,

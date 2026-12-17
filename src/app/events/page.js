@@ -5,14 +5,14 @@ import { pageMeta } from "@/lib/meta";
 import { FLAGSHIPS } from "@/content/site";
 import allEvents from "@/content/events.json";
 import Img from "@/components/site/Img";
-import { SHOW_INITIATIVE } from "@/lib/release";
+import { SHOW_INITIATIVE, SHOW_WORKSHOP } from "@/lib/release";
 
 export const metadata = pageMeta("Events", "Selected engagements, 2022–2027: forums, trainings, consultations and dialogues P/ PRABHAVEE has taken part in, filterable by type and year, with photos.", "/events");
 
 // Entries marked "hidden" are kept in the file but not shown.
 const COUNT_WORDS = { 9: "Nine", 10: "Ten", 11: "Eleven", 12: "Twelve" };
-const flagships = FLAGSHIPS.filter((f) => !(f.gate === "initiative" && !SHOW_INITIATIVE));
-const events = allEvents.filter((e) => !e.hidden && !(e.gate === "initiative" && !SHOW_INITIATIVE));
+const flagships = FLAGSHIPS.filter((f) => !(f.gate === "initiative" && !SHOW_INITIATIVE) && !(f.gate === "workshop" && !SHOW_WORKSHOP));
+const events = allEvents.filter((e) => !e.hidden && !(e.gate === "initiative" && !SHOW_INITIATIVE) && !(e.gate === "workshop" && !SHOW_WORKSHOP));
 
 export default function Events() {
   const years = events.flatMap((e) => e.year.match(/20\d\d/g) || []).sort();
